@@ -1,0 +1,23 @@
+# Sensitive database credentials & environment files
+app/config/db.php
+db.php
+.env
+*.env
+
+# SSL/TLS certificates and SSH keys
+*.pem
+*.ppk
+*.key
+*.crt
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
